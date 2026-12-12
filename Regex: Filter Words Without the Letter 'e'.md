@@ -14,6 +14,8 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="680" height="261" alt="Screenshot 2026-12-10 105518" src="https://github.com/user-attachments/assets/710cc1f5-d0a0-4069-b52e-76ddd6aff41d" />
 

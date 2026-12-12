@@ -15,6 +15,8 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="483" height="300" alt="Screenshot 2026-12-10 105630" src="https://github.com/user-attachments/assets/47098175-aa45-4501-97ac-cf1f7278bbde" />
 

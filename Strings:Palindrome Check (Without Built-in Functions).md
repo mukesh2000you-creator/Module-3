@@ -12,6 +12,8 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="450" height="179" alt="Screenshot 2026-12-10 105751" src="https://github.com/user-attachments/assets/84927b0c-9b34-4dd0-9710-84576da040e8" />
 

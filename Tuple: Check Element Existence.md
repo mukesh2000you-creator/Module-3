@@ -10,6 +10,8 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="602" height="109" alt="Screenshot 2026-12-10 105904" src="https://github.com/user-attachments/assets/783a1786-da36-4749-a1fd-f155c2db63f1" />
 

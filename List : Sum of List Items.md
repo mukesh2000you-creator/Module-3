@@ -9,6 +9,8 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="369" height="90" alt="Screenshot 2026-12-10 105340" src="https://github.com/user-attachments/assets/b43bf291-f9a3-4fa0-9933-b1f431db543e" />
 
