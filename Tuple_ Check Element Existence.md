@@ -13,11 +13,20 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="602" height="109" alt="Screenshot 2026-12-10 105904" src="https://github.com/user-attachments/assets/783a1786-da36-4749-a1fd-f155c2db63f1" />
+```python
+x = ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 12)
+print("Tuple:", x)
+print("'n' in tuple:", 'n' in x)
+print("8 in tuple:", 8 in x)
+```
 
 ## Output
 
-<img width="289" height="103" alt="Screenshot 2026-12-10 105908" src="https://github.com/user-attachments/assets/aaaba033-5d21-46d2-aa67-627a3771a17d" />
+```text
+Tuple: ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 12)
+'n' in tuple: True
+8 in tuple: True
+```
 
 ## Result
-Thus, the Python program to check whether the elements 'n' and 8 exist within a tuple was written and executed successfully, and the output was verified.
+The program checks whether `'n'` and `8` exist in the tuple using the `in` operator.

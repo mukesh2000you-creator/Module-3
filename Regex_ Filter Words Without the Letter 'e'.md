@@ -17,11 +17,24 @@ To write a Python program that filters out and returns all elements from a list 
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="680" height="261" alt="Screenshot 2026-12-10 105518" src="https://github.com/user-attachments/assets/710cc1f5-d0a0-4069-b52e-76ddd6aff41d" />
+```python
+import re
+
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print("Words without 'e':", l1)
+```
 
 ## Output
 
-<img width="246" height="72" alt="Screenshot 2026-12-10 105524" src="https://github.com/user-attachments/assets/d53bb697-9017-4971-8e5e-85ffe5e6f2ef" />
+```text
+Words without 'e': ['goal', 'sit']
+```
 
 ## Result
-Thus, the Python program to filter out words that do not contain the letter 'e' using regular expressions was written and executed successfully, and the output was verified.
+The program filters out words containing `'e'` using `re.search()` and prints the remaining words.

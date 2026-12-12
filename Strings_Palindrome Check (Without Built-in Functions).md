@@ -15,11 +15,21 @@ To write a Python program to check whether the string `"google"` is a **palindro
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="450" height="179" alt="Screenshot 2026-12-10 105751" src="https://github.com/user-attachments/assets/84927b0c-9b34-4dd0-9710-84576da040e8" />
+```python
+text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(text, "is a palindrome.")
+else:
+    print(text, "is not a palindrome.")
+```
 
 ## Output
 
-<img width="307" height="49" alt="Screenshot 2026-12-10 105757" src="https://github.com/user-attachments/assets/1c3d4599-0bc0-4f40-bb37-ebae75af61cc" />
+```text
+google is not a palindrome.
+```
 
 ## Result
-Thus, the Python program to check whether the string "google" is a palindrome was written and executed successfully, and the output was verified.
+The program reverses `"google"` using string slicing `[::-1]` and verifies that it is not a palindrome.
